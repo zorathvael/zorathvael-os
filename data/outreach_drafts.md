@@ -101,13 +101,13 @@ Suggested message:
 Suggested message:
 > I noticed this specific problem in your issue: Failure kind: pytest ERROR Test node: tests/e2e/online serving/test qwen2 5 omni expansion.py::test mix to text audio 001[omni server0]. I can investigate the failing workflow/job/step, identify the error fingerprint and likely cause, and return prioritized remediation steps. Fixed price: 10 USDT or Rp149,000. If you want the recovery diagnostic, open the Zorathvael order form: https://zorathvael.github.io/zorathvael-os/order/?service=ci_failure_recovery.
 
-## 10. MiLab-Bit/Cardio#1 — score 48/100
+## 10. robtandy/datafusion#87 — score 46/100
 - Commercial score: 100/100
 - Buyer-intent score: 45/100
-- Issue: https://github.com/MiLab-Bit/Cardio/issues/1
-- Public profile: https://github.com/MiLab-Bit
+- Issue: https://github.com/robtandy/datafusion/issues/87
+- Public profile: https://github.com/robtandy
 - Offer: CI Failure Recovery — 10 USDT / Rp149,000
-- Evidence: build failed, workflow, build, failed
+- Evidence: build failed, build, failed, 2 comments
 
 Suggested message:
-> I noticed this specific problem in your issue: Evidence Latest inspected public workflow: 2026-10-26 CI 40341253321 (failed). The preflight job log shows: - ModuleNotFoundError: No module named 'openclaw core' during offline smoke/import; the current cardio/llm.py imports openclaw core.gateway.Gateway . - Frontend: npm error Cannot read properties of null (reading 'edgesOut') , then vite: not found . -. I can investigate the failing workflow/job/step, identify the error fingerprint and likely cause, and return prioritized remediation steps. Fixed price: 10 USDT or Rp149,000. If you want the recovery diagnostic, open the Zorathvael order form: https://zorathvael.github.io/zorathvael-os/order/?service=ci_failure_recovery.
+> I noticed this specific problem in your issue: The full-suite safety net found that ws-clippy fails on datafusion/new ex at cf9047316 .. I can investigate the failing workflow/job/step, identify the error fingerprint and likely cause, and return prioritized remediation steps. Fixed price: 10 USDT or Rp149,000. If you want the recovery diagnostic, open the Zorathvael order form: https://zorathvael.github.io/zorathvael-os/order/?service=ci_failure_recovery.
