@@ -94,7 +94,7 @@ Suggested message:
 - Commercial score: 99/100
 - Buyer-intent score: 45/100
 - Issue: https://github.com/paiml/whisper.apr/issues/99
-- Public profile: https://github.com/noahgift
+- Public profile: https://paiml.com/
 - Offer: CI Failure Recovery — 10 USDT / Rp149,000
 - Evidence: build failed, build, failed
 
