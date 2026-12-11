@@ -57,18 +57,7 @@ Suggested message:
 Suggested message:
 > I noticed this specific problem in your issue: The required runtime CI build failed while acquiring WASI SDK 33.0: the GitHub release download returned HTTP 504 (Gateway Time-out). Build Analysis reported this build failure as unmatched. This is unrelated to the TAR destination-handling changes in the source PR: the failure is in MSBuild's DownloadFile task, before tool extraction or TAR tests, and the. I can investigate the failing workflow/job/step, identify the error fingerprint and likely cause, and return prioritized remediation steps. Fixed price: 10 USDT or Rp149,000. If you want the recovery diagnostic, open the Zorathvael order form: https://zorathvael.github.io/zorathvael-os/order/?service=ci_failure_recovery.
 
-## 6. crewship-ai/crewship#5294 — score 51/100
-- Commercial score: 100/100
-- Buyer-intent score: 45/100
-- Issue: https://github.com/crewship-ai/crewship/issues/5294
-- Public profile: https://www.unify.cz
-- Offer: CI Failure Recovery — 10 USDT / Rp149,000
-- Evidence: ci failed, api, deployment, failed, 2 comments
-
-Suggested message:
-> I noticed this specific problem in your issue: Main push CI failed on 2900ef73, c9b980a7 and dad4e4b3. The first run failed the CLI summed race erosion alarm (3626.996s 3360s); API was green at4998.635s. The next API aggregates were5447.060s and5324.432s 5200s. Required limits must not increase, coverage must not shrink. Merge-group warnings already exposed the problem before merges.. I can investigate the failing workflow/job/step, identify the error fingerprint and likely cause, and return prioritized remediation steps. Fixed price: 10 USDT or Rp149,000. If you want the recovery diagnostic, open the Zorathvael order form: https://zorathvael.github.io/zorathvael-os/order/?service=ci_failure_recovery.
-
-## 7. vllm-project/vllm-omni#10981 — score 50/100
+## 6. vllm-project/vllm-omni#10981 — score 50/100
 - Commercial score: 100/100
 - Buyer-intent score: 45/100
 - Issue: https://github.com/vllm-project/vllm-omni/issues/10981
@@ -79,7 +68,7 @@ Suggested message:
 Suggested message:
 > I noticed this specific problem in your issue: Failure kind: pytest ERROR Test node: tests/e2e/online serving/test qwen2 5 omni expansion.py::test mix to text audio 001[omni server0]. I can investigate the failing workflow/job/step, identify the error fingerprint and likely cause, and return prioritized remediation steps. Fixed price: 10 USDT or Rp149,000. If you want the recovery diagnostic, open the Zorathvael order form: https://zorathvael.github.io/zorathvael-os/order/?service=ci_failure_recovery.
 
-## 8. robtandy/datafusion#87 — score 46/100
+## 7. robtandy/datafusion#87 — score 46/100
 - Commercial score: 100/100
 - Buyer-intent score: 45/100
 - Issue: https://github.com/robtandy/datafusion/issues/87
@@ -90,7 +79,7 @@ Suggested message:
 Suggested message:
 > I noticed this specific problem in your issue: The full-suite safety net found that ws-clippy fails on datafusion/new ex at cf9047316 .. I can investigate the failing workflow/job/step, identify the error fingerprint and likely cause, and return prioritized remediation steps. Fixed price: 10 USDT or Rp149,000. If you want the recovery diagnostic, open the Zorathvael order form: https://zorathvael.github.io/zorathvael-os/order/?service=ci_failure_recovery.
 
-## 9. paiml/whisper.apr#99 — score 42/100
+## 8. paiml/whisper.apr#99 — score 42/100
 - Commercial score: 99/100
 - Buyer-intent score: 45/100
 - Issue: https://github.com/paiml/whisper.apr/issues/99
@@ -101,7 +90,7 @@ Suggested message:
 Suggested message:
 > I noticed this specific problem in your issue: .github/workflows/nightly.yml skips the build unless git log --since="24 hours ago" finds a commit. That is a wall-clock window, not "was HEAD built?". - A nightly whose build failed is never retried on a quiet day. Every later scheduled run is green, with build and release skipped. - A scheduled run that is dropped, queued or fires late leaves commits. I can investigate the failing workflow/job/step, identify the error fingerprint and likely cause, and return prioritized remediation steps. Fixed price: 10 USDT or Rp149,000. If you want the recovery diagnostic, open the Zorathvael order form: https://zorathvael.github.io/zorathvael-os/order/?service=ci_failure_recovery.
 
-## 10. iodn/android-usb-device-info#6 — score 42/100
+## 9. iodn/android-usb-device-info#6 — score 42/100
 - Commercial score: 99/100
 - Buyer-intent score: 45/100
 - Issue: https://github.com/iodn/android-usb-device-info/issues/6
@@ -111,3 +100,14 @@ Suggested message:
 
 Suggested message:
 > I noticed this specific problem in your issue: F-Droid build failed. I can investigate the failing workflow/job/step, identify the error fingerprint and likely cause, and return prioritized remediation steps. Fixed price: 10 USDT or Rp149,000. If you want the recovery diagnostic, open the Zorathvael order form: https://zorathvael.github.io/zorathvael-os/order/?service=ci_failure_recovery.
+
+## 10. three-feathers/agent-durbar#1834 — score 42/100
+- Commercial score: 99/100
+- Buyer-intent score: 45/100
+- Issue: https://github.com/three-feathers/agent-durbar/issues/1834
+- Public profile: https://github.com/vikramgorla
+- Offer: CI Failure Recovery — 10 USDT / Rp149,000
+- Evidence: build failed, build, failed
+
+Suggested message:
+> I noticed this specific problem in your issue: Found at the v0.1.23 fold (2026-11-17): the site build failed on the folded notes. Two fragment bullets used a phrase on docs/site/unreleased.json (spec 104 FR-008) and one bullet began with a spec number. The fold agent reworded three bullets in CHANGELOG.md only; nothing checks fragments before they merge, so every fold can hit this.. I can investigate the failing workflow/job/step, identify the error fingerprint and likely cause, and return prioritized remediation steps. Fixed price: 10 USDT or Rp149,000. If you want the recovery diagnostic, open the Zorathvael order form: https://zorathvael.github.io/zorathvael-os/order/?service=ci_failure_recovery.
