@@ -13,7 +13,18 @@
 Suggested message:
 > I noticed this specific problem in your issue: Daily Cross-Workflow Summary — 2026-12-10 Snapshot : 2026-12-10 09:26 UTC · Only completed runs counted · Checked hourly; updated when new failures are found. I can investigate the failing workflow/job/step, identify the error fingerprint and likely cause, and return prioritized remediation steps. Fixed price: 10 USDT or Rp149,000. If you want the recovery diagnostic, open the Zorathvael order form: https://zorathvael.github.io/zorathvael-os/order/?service=ci_failure_recovery.
 
-## 2. shubhodeep1/coding-workflows#10064 — score 76/100
+## 2. maarco/pr-chain-kit#446 — score 50/100
+- Commercial score: 100/100
+- Buyer-intent score: 55/100
+- Issue: https://github.com/maarco/pr-chain-kit/issues/446
+- Public profile: https://github.com/maarco
+- Offer: CI Failure Recovery — 10 USDT / Rp149,000
+- Evidence: build failed, build, failed, 58 comments
+
+Suggested message:
+> I noticed this specific problem in your issue: On a local-mode chain, the Issues page shows a build build-failed tag on each failed issue (131 open issues in one live chain), but:. I can investigate the failing workflow/job/step, identify the error fingerprint and likely cause, and return prioritized remediation steps. Fixed price: 10 USDT or Rp149,000. If you want the recovery diagnostic, open the Zorathvael order form: https://zorathvael.github.io/zorathvael-os/order/?service=ci_failure_recovery.
+
+## 3. shubhodeep1/coding-workflows#10064 — score 76/100
 - Commercial score: 100/100
 - Buyer-intent score: 45/100
 - Issue: https://github.com/shubhodeep1/coding-workflows/issues/10064
@@ -24,7 +35,7 @@ Suggested message:
 Suggested message:
 > I noticed this specific problem in your issue: A PR that adds a file under scripts/ , .github/workflows/ or prompts/ must also list it in docs/INVENTORY.md , or the "Inventory parity" CI step fails. The files touched grant the pipeline writes from an approved plan does not include docs/INVENTORY.md unless the plan happened to name it, so the implementer and the autofix editor may not make that edit. Add. I can investigate the failing workflow/job/step, identify the error fingerprint and likely cause, and return prioritized remediation steps. Fixed price: 10 USDT or Rp149,000. If you want the recovery diagnostic, open the Zorathvael order form: https://zorathvael.github.io/zorathvael-os/order/?service=ci_failure_recovery.
 
-## 3. vllm-project/vllm-omni#10981 — score 50/100
+## 4. vllm-project/vllm-omni#10981 — score 50/100
 - Commercial score: 100/100
 - Buyer-intent score: 45/100
 - Issue: https://github.com/vllm-project/vllm-omni/issues/10981
@@ -35,7 +46,7 @@ Suggested message:
 Suggested message:
 > I noticed this specific problem in your issue: Failure kind: pytest ERROR Test node: tests/e2e/online serving/test qwen2 5 omni expansion.py::test mix to text audio 001[omni server0]. I can investigate the failing workflow/job/step, identify the error fingerprint and likely cause, and return prioritized remediation steps. Fixed price: 10 USDT or Rp149,000. If you want the recovery diagnostic, open the Zorathvael order form: https://zorathvael.github.io/zorathvael-os/order/?service=ci_failure_recovery.
 
-## 4. paiml/whisper.apr#99 — score 42/100
+## 5. paiml/whisper.apr#99 — score 42/100
 - Commercial score: 99/100
 - Buyer-intent score: 45/100
 - Issue: https://github.com/paiml/whisper.apr/issues/99
@@ -46,7 +57,7 @@ Suggested message:
 Suggested message:
 > I noticed this specific problem in your issue: .github/workflows/nightly.yml skips the build unless git log --since="24 hours ago" finds a commit. That is a wall-clock window, not "was HEAD built?". - A nightly whose build failed is never retried on a quiet day. Every later scheduled run is green, with build and release skipped. - A scheduled run that is dropped, queued or fires late leaves commits. I can investigate the failing workflow/job/step, identify the error fingerprint and likely cause, and return prioritized remediation steps. Fixed price: 10 USDT or Rp149,000. If you want the recovery diagnostic, open the Zorathvael order form: https://zorathvael.github.io/zorathvael-os/order/?service=ci_failure_recovery.
 
-## 5. iodn/android-usb-device-info#6 — score 42/100
+## 6. iodn/android-usb-device-info#6 — score 42/100
 - Commercial score: 99/100
 - Buyer-intent score: 45/100
 - Issue: https://github.com/iodn/android-usb-device-info/issues/6
@@ -56,17 +67,6 @@ Suggested message:
 
 Suggested message:
 > I noticed this specific problem in your issue: F-Droid build failed. I can investigate the failing workflow/job/step, identify the error fingerprint and likely cause, and return prioritized remediation steps. Fixed price: 10 USDT or Rp149,000. If you want the recovery diagnostic, open the Zorathvael order form: https://zorathvael.github.io/zorathvael-os/order/?service=ci_failure_recovery.
-
-## 6. three-feathers/agent-durbar#1834 — score 42/100
-- Commercial score: 99/100
-- Buyer-intent score: 45/100
-- Issue: https://github.com/three-feathers/agent-durbar/issues/1834
-- Public profile: https://github.com/vikramgorla
-- Offer: CI Failure Recovery — 10 USDT / Rp149,000
-- Evidence: build failed, build, failed
-
-Suggested message:
-> I noticed this specific problem in your issue: Found at the v0.1.23 fold (2026-11-17): the site build failed on the folded notes. Two fragment bullets used a phrase on docs/site/unreleased.json (spec 104 FR-008) and one bullet began with a spec number. The fold agent reworded three bullets in CHANGELOG.md only; nothing checks fragments before they merge, so every fold can hit this.. I can investigate the failing workflow/job/step, identify the error fingerprint and likely cause, and return prioritized remediation steps. Fixed price: 10 USDT or Rp149,000. If you want the recovery diagnostic, open the Zorathvael order form: https://zorathvael.github.io/zorathvael-os/order/?service=ci_failure_recovery.
 
 ## 7. thebadman7824/wodx#1532 — score 37/100
 - Commercial score: 94/100
