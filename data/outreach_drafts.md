@@ -72,7 +72,7 @@ Suggested message:
 - Commercial score: 100/100
 - Buyer-intent score: 45/100
 - Issue: https://github.com/HiromiShikata/npm-cli-github-issue-tower-defence-management/issues/4145
-- Public profile: https://github.com/HiromiShikata
+- Public profile: https://hiromishikata.github.io/profile/generated/HiromiShikata-FullStack-Engineer-and-Manager.resume.full.en.html
 - Offer: CI Failure Recovery — 10 USDT / Rp149,000
 - Evidence: workflow failed, workflow, failed, 1 comments
 
