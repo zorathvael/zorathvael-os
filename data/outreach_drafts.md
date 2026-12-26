@@ -46,18 +46,7 @@ Suggested message:
 Suggested message:
 > I noticed this specific workflow need in your issue: When building sign-up or verification flows, developers often face a common tension: how to automate user onboarding without inviting high-risk accounts. Relying on a binary "registered" status is often insufficient, as it doesn't distinguish between a long-standing, active mobile number and a potentially ephemeral or suspicious line. The Phone Trust Score. I can map the current process, identify the highest-value automation opportunity, and return a practical implementation plan. Fixed price: 20 USDT or Rp299,000. If you want the blueprint, open the Zorathvael order form: https://zorathvael.github.io/zorathvael-os/order/?service=automation_blueprint.
 
-## 5. vllm-project/vllm-omni#10981 — score 50/100
-- Commercial score: 100/100
-- Buyer-intent score: 45/100
-- Issue: https://github.com/vllm-project/vllm-omni/issues/10981
-- Public profile: https://github.com/yenuo26
-- Offer: CI Failure Recovery — 10 USDT / Rp149,000
-- Evidence: ci failed, build, failed, 5 comments
-
-Suggested message:
-> I noticed this specific problem in your issue: Failure kind: pytest ERROR Test node: tests/e2e/online serving/test qwen2 5 omni expansion.py::test mix to text audio 001[omni server0]. I can investigate the failing workflow/job/step, identify the error fingerprint and likely cause, and return prioritized remediation steps. Fixed price: 10 USDT or Rp149,000. If you want the recovery diagnostic, open the Zorathvael order form: https://zorathvael.github.io/zorathvael-os/order/?service=ci_failure_recovery.
-
-## 6. HiromiShikata/npm-cli-github-issue-tower-defence-management#4145 — score 47/100
+## 5. HiromiShikata/npm-cli-github-issue-tower-defence-management#4145 — score 47/100
 - Commercial score: 100/100
 - Buyer-intent score: 45/100
 - Issue: https://github.com/HiromiShikata/npm-cli-github-issue-tower-defence-management/issues/4145
@@ -68,7 +57,7 @@ Suggested message:
 Suggested message:
 > I noticed this specific problem in your issue: - Console tests on main stop failing intermittently, so that the default-branch Test, Publish and Console UI workflows do not go red on commits that do not break the console. - Done when the cause of each failure below is identified and fixed on main , and the same tests pass on main afterwards. - Scope: the three default-branch CI failure notifications. I can investigate the failing workflow/job/step, identify the error fingerprint and likely cause, and return prioritized remediation steps. Fixed price: 10 USDT or Rp149,000. If you want the recovery diagnostic, open the Zorathvael order form: https://zorathvael.github.io/zorathvael-os/order/?service=ci_failure_recovery.
 
-## 7. cloudflare/vinext#5408 — score 46/100
+## 6. cloudflare/vinext#5408 — score 46/100
 - Commercial score: 100/100
 - Buyer-intent score: 45/100
 - Issue: https://github.com/cloudflare/vinext/issues/5408
@@ -78,6 +67,17 @@ Suggested message:
 
 Suggested message:
 > I noticed this specific problem in your issue: Summary In Next.js, aliasing a module to false ( turbopack: { resolveAlias: { 'some-lib': false } } , or the webpack equivalent) resolves every import of it to an empty module, a common way to stub out optional or server-only dependencies. vinext drops false alias values, so the import is resolved normally and the build fails with Rolldown failed to resolve. I can investigate the failing workflow/job/step, identify the error fingerprint and likely cause, and return prioritized remediation steps. Fixed price: 10 USDT or Rp149,000. If you want the recovery diagnostic, open the Zorathvael order form: https://zorathvael.github.io/zorathvael-os/order/?service=ci_failure_recovery.
+
+## 7. stenopress/steno#401 — score 42/100
+- Commercial score: 99/100
+- Buyer-intent score: 45/100
+- Issue: https://github.com/stenopress/steno/issues/401
+- Public profile: https://github.com/GabsEdits
+- Offer: CI Failure Recovery — 10 USDT / Rp149,000
+- Evidence: build failed, build, failed
+
+Suggested message:
+> I noticed this specific problem in your issue: Doctor prints the diagnostics, then labels the error “Build failed” and prints full CLI help. It should return exit status 1 after its report.. I can investigate the failing workflow/job/step, identify the error fingerprint and likely cause, and return prioritized remediation steps. Fixed price: 10 USDT or Rp149,000. If you want the recovery diagnostic, open the Zorathvael order form: https://zorathvael.github.io/zorathvael-os/order/?service=ci_failure_recovery.
 
 ## 8. lfortran/lfortran#21095 — score 42/100
 - Commercial score: 99/100
