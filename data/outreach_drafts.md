@@ -83,7 +83,7 @@ Suggested message:
 - Commercial score: 99/100
 - Buyer-intent score: 45/100
 - Issue: https://github.com/stenopress/steno/issues/401
-- Public profile: https://github.com/GabsEdits
+- Public profile: https://gxbs.dev
 - Offer: CI Failure Recovery — 10 USDT / Rp149,000
 - Evidence: build failed, build, failed
 
