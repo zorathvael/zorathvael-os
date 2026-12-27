@@ -101,13 +101,13 @@ Suggested message:
 Suggested message:
 > I noticed this specific problem in your issue: A variant of the issue in 21092 and the same premise applies.. I can investigate the failing workflow/job/step, identify the error fingerprint and likely cause, and return prioritized remediation steps. Fixed price: 10 USDT or Rp149,000. If you want the recovery diagnostic, open the Zorathvael order form: https://zorathvael.github.io/zorathvael-os/order/?service=ci_failure_recovery.
 
-## 10. paiml/whisper.apr#99 — score 42/100
-- Commercial score: 99/100
+## 10. thebadman7824/wodx#1532 — score 37/100
+- Commercial score: 94/100
 - Buyer-intent score: 45/100
-- Issue: https://github.com/paiml/whisper.apr/issues/99
-- Public profile: https://paiml.com/
+- Issue: https://github.com/thebadman7824/wodx/issues/1532
+- Public profile: https://github.com/thebadman7824
 - Offer: CI Failure Recovery — 10 USDT / Rp149,000
-- Evidence: build failed, build, failed
+- Evidence: ci failed, failed
 
 Suggested message:
-> I noticed this specific problem in your issue: .github/workflows/nightly.yml skips the build unless git log --since="24 hours ago" finds a commit. That is a wall-clock window, not "was HEAD built?". - A nightly whose build failed is never retried on a quiet day. Every later scheduled run is green, with build and release skipped. - A scheduled run that is dropped, queued or fires late leaves commits. I can investigate the failing workflow/job/step, identify the error fingerprint and likely cause, and return prioritized remediation steps. Fixed price: 10 USDT or Rp149,000. If you want the recovery diagnostic, open the Zorathvael order form: https://zorathvael.github.io/zorathvael-os/order/?service=ci_failure_recovery.
+> I noticed this specific problem in your issue: CI failed (3): - 2786 Cite parser: name the 2002 Dark Ages Companion and WoD: Combat (claude/cite-aliases-combat-dacomp): CI failed (checks, merge rules, checks, merge rules): its thread must fix it - 2765 Tannery narrow yard; moved parts keep to dry land or water (B8298) (claude/project-thread-lnhgfc): CI failed (checks): its thread must fix it - 2693 Main. I can investigate the failing workflow/job/step, identify the error fingerprint and likely cause, and return prioritized remediation steps. Fixed price: 10 USDT or Rp149,000. If you want the recovery diagnostic, open the Zorathvael order form: https://zorathvael.github.io/zorathvael-os/order/?service=ci_failure_recovery.
