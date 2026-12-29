@@ -57,7 +57,18 @@ Suggested message:
 Suggested message:
 > I noticed this specific workflow need in your issue: When building sign-up or verification flows, developers often face a common tension: how to automate user onboarding without inviting high-risk accounts. Relying on a binary "registered" status is often insufficient, as it doesn't distinguish between a long-standing, active mobile number and a potentially ephemeral or suspicious line. The Phone Trust Score. I can map the current process, identify the highest-value automation opportunity, and return a practical implementation plan. Fixed price: 20 USDT or Rp299,000. If you want the blueprint, open the Zorathvael order form: https://zorathvael.github.io/zorathvael-os/order/?service=automation_blueprint.
 
-## 6. HiromiShikata/npm-cli-github-issue-tower-defence-management#4145 — score 47/100
+## 6. proyecto26/projectx#149 — score 62/100
+- Commercial score: 100/100
+- Buyer-intent score: 45/100
+- Issue: https://github.com/proyecto26/projectx/issues/149
+- Public profile: https://github.com/jdnichollsc
+- Offer: CI Failure Recovery — 10 USDT / Rp149,000
+- Evidence: workflow failed, webhook, workflow, api, ai, failed, 1 comments
+
+Suggested message:
+> I noticed this specific problem in your issue: I ran the order flow on 0f65f38 with a local stand-in for Stripe. Two failures leave the order and its workflow disagreeing, and neither one recovers.. I can investigate the failing workflow/job/step, identify the error fingerprint and likely cause, and return prioritized remediation steps. Fixed price: 10 USDT or Rp149,000. If you want the recovery diagnostic, open the Zorathvael order form: https://zorathvael.github.io/zorathvael-os/order/?service=ci_failure_recovery.
+
+## 7. HiromiShikata/npm-cli-github-issue-tower-defence-management#4145 — score 47/100
 - Commercial score: 100/100
 - Buyer-intent score: 45/100
 - Issue: https://github.com/HiromiShikata/npm-cli-github-issue-tower-defence-management/issues/4145
@@ -68,7 +79,7 @@ Suggested message:
 Suggested message:
 > I noticed this specific problem in your issue: - Console tests on main stop failing intermittently, so that the default-branch Test, Publish and Console UI workflows do not go red on commits that do not break the console. - Done when the cause of each failure below is identified and fixed on main , and the same tests pass on main afterwards. - Scope: the three default-branch CI failure notifications. I can investigate the failing workflow/job/step, identify the error fingerprint and likely cause, and return prioritized remediation steps. Fixed price: 10 USDT or Rp149,000. If you want the recovery diagnostic, open the Zorathvael order form: https://zorathvael.github.io/zorathvael-os/order/?service=ci_failure_recovery.
 
-## 7. cloudflare/vinext#5408 — score 46/100
+## 8. cloudflare/vinext#5408 — score 46/100
 - Commercial score: 100/100
 - Buyer-intent score: 45/100
 - Issue: https://github.com/cloudflare/vinext/issues/5408
@@ -79,7 +90,7 @@ Suggested message:
 Suggested message:
 > I noticed this specific problem in your issue: Summary In Next.js, aliasing a module to false ( turbopack: { resolveAlias: { 'some-lib': false } } , or the webpack equivalent) resolves every import of it to an empty module, a common way to stub out optional or server-only dependencies. vinext drops false alias values, so the import is resolved normally and the build fails with Rolldown failed to resolve. I can investigate the failing workflow/job/step, identify the error fingerprint and likely cause, and return prioritized remediation steps. Fixed price: 10 USDT or Rp149,000. If you want the recovery diagnostic, open the Zorathvael order form: https://zorathvael.github.io/zorathvael-os/order/?service=ci_failure_recovery.
 
-## 8. stenopress/steno#401 — score 42/100
+## 9. stenopress/steno#401 — score 42/100
 - Commercial score: 99/100
 - Buyer-intent score: 45/100
 - Issue: https://github.com/stenopress/steno/issues/401
@@ -90,7 +101,7 @@ Suggested message:
 Suggested message:
 > I noticed this specific problem in your issue: Doctor prints the diagnostics, then labels the error “Build failed” and prints full CLI help. It should return exit status 1 after its report.. I can investigate the failing workflow/job/step, identify the error fingerprint and likely cause, and return prioritized remediation steps. Fixed price: 10 USDT or Rp149,000. If you want the recovery diagnostic, open the Zorathvael order form: https://zorathvael.github.io/zorathvael-os/order/?service=ci_failure_recovery.
 
-## 9. lfortran/lfortran#21095 — score 42/100
+## 10. lfortran/lfortran#21095 — score 42/100
 - Commercial score: 99/100
 - Buyer-intent score: 45/100
 - Issue: https://github.com/lfortran/lfortran/issues/21095
@@ -100,14 +111,3 @@ Suggested message:
 
 Suggested message:
 > I noticed this specific problem in your issue: A variant of the issue in 21092 and the same premise applies.. I can investigate the failing workflow/job/step, identify the error fingerprint and likely cause, and return prioritized remediation steps. Fixed price: 10 USDT or Rp149,000. If you want the recovery diagnostic, open the Zorathvael order form: https://zorathvael.github.io/zorathvael-os/order/?service=ci_failure_recovery.
-
-## 10. thebadman7824/wodx#1532 — score 37/100
-- Commercial score: 94/100
-- Buyer-intent score: 45/100
-- Issue: https://github.com/thebadman7824/wodx/issues/1532
-- Public profile: https://github.com/thebadman7824
-- Offer: CI Failure Recovery — 10 USDT / Rp149,000
-- Evidence: ci failed, failed
-
-Suggested message:
-> I noticed this specific problem in your issue: CI failed (3): - 2786 Cite parser: name the 2002 Dark Ages Companion and WoD: Combat (claude/cite-aliases-combat-dacomp): CI failed (checks, merge rules, checks, merge rules): its thread must fix it - 2765 Tannery narrow yard; moved parts keep to dry land or water (B8298) (claude/project-thread-lnhgfc): CI failed (checks): its thread must fix it - 2693 Main. I can investigate the failing workflow/job/step, identify the error fingerprint and likely cause, and return prioritized remediation steps. Fixed price: 10 USDT or Rp149,000. If you want the recovery diagnostic, open the Zorathvael order form: https://zorathvael.github.io/zorathvael-os/order/?service=ci_failure_recovery.
